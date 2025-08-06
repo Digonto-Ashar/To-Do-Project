@@ -1,0 +1,67 @@
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden; /* Allow vertical scroll if needed */
+  overflow-y: auto;
+  font-family: 'Roboto', sans-serif;
+  background: #f0f2f5; /* Light neutral background outside gradient */
+}
+
+/* Container for blue strip at top */
+.home-wrapper {
+  width: 100%;
+  background: linear-gradient(to right, #6dd5fa, #2980b9);
+  padding: 40px 0 60px; /* Top padding to separate from top */
+  display: flex;
+  justify-content: center;
+}
+
+/* The white box with welcome text */
+.home-card {
+  background: #fff;
+  padding: 25px 30px;
+  border-radius: 15px;
+  box-shadow: 0 10px 15px rgba(0,0,0,0.1);
+  max-width: 500px;
+  width: 90%;
+  margin-top: 0; /* Remove default margin */
+  text-align: center;
+}
+
+/* Heading */
+.home-card h1 {
+  font-size: 2rem;
+  margin-bottom: 12px;
+  color: #2c3e50;
+}
+
+.home-card h1 span {
+  color: #2980b9;
+}
+
+/* Paragraph */
+.home-card p {
+  font-size: 1.05rem;
+  color: #555;
+  line-height: 1.5;
+  margin-bottom: 20px;
+}
+
+/* Button */
+.home-card button {
+  background: linear-gradient(to right, #6dd5fa, #2980b9);
+  border: none;
+  padding: 10px 22px;
+  font-size: 1rem;
+  border-radius: 25px;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.home-card button:hover {
+  background: linear-gradient(to right, #2980b9, #6dd5fa);
+  transform: translateY(-2px);
+  box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+}

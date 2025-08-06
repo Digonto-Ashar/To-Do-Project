@@ -1,0 +1,19 @@
+<div class="todo-container" *ngIf="task">
+  <h2>Task Details</h2>
+  
+  <!-- Task Title -->
+  <p><strong>Title:</strong> {{ task.title }}</p>
+  
+  <!-- Task Status -->
+  <p><strong>Status:</strong> {{ task.completed ? 'Completed' : 'Pending' }}</p>
+  
+  <!-- Description Box -->
+  <label><strong>Description:</strong></label>
+  <textarea [(ngModel)]="task.description" rows="4" placeholder="Enter description..."></textarea>
+  
+  <!-- Buttons -->
+  <div class="button-group">
+    <button (click)="saveDescription()">Save</button>
+    <button routerLink="/todo">Back to List</button>
+  </div>
+</div>
